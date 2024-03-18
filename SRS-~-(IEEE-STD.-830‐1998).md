@@ -1,4 +1,4 @@
-[1\. Introducción](#INTRODUCCIÓN)
+[1\. Introducción](/#INTRODUCCIÓN)
 
 [1.1. Propósito](#_gdswfk6g17py)
 
