@@ -1,0 +1,1 @@
+![Modelo de dominio](https://github.com/RubizZ/IS2-Trendy/assets/45830465/dceb6759-fe43-4ac9-a43b-b918e850adb9)
