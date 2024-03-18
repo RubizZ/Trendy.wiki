@@ -1,5 +1,3 @@
-# **SRS ~ (EN FORMATO IEEE STD. 830-1998)**
-
 [1\. Introducción](#_pe58ptq38u3e)
 
 [1.1. Propósito](#_gdswfk6g17py)
